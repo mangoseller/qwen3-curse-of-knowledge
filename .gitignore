@@ -1,0 +1,10 @@
+# generated
+/figures/
+/outputs/
+/runs/
+
+# environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

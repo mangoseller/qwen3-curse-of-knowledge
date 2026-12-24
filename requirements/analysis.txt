@@ -1,0 +1,5 @@
+# Analysis and figures; Python 3.11.
+numpy==1.26.4
+pandas==2.1.4
+pyarrow==16.1.0
+matplotlib==3.7.5

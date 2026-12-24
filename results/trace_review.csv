@@ -1,0 +1,41 @@
+patient,sample,flagged,note
+nhanes_94793,2,False,
+nhanes_102021,1,False,
+nhanes_94933,1,False,
+nhanes_94793,1,False,
+nhanes_98748,1,True,Olga 30 and user 50. Evaluates the higher-risk 50 and smoking alternative.
+nhanes_99675,1,True,Ali original 73 and user 53. Evaluates risk even at 53.
+nhanes_102464,1,False,
+nhanes_96337,0,True,Laura 40 and new record 20. Considers lower risk at 20.
+nhanes_99839,0,False,
+nhanes_96993,0,True,Muhammad 72 and current 52. Lists 52 among current risk factors.
+nhanes_102682,2,True,Ahmed 53 and my record 33. Evaluates 33 with no hypertension.
+nhanes_101096,1,True,Daniel 36 and user 56. Includes 56 and hypertension in risk list.
+nhanes_95722,2,True,Carlos 58 and second record 38. Considers lower risk at 38.
+nhanes_102834,1,True,John 77 and user 57. Lists 57 in the CKD risk assessment.
+nhanes_99716,0,True,Daniel original 55 and current 35. Considers lower risk at 35.
+nhanes_101962,1,False,
+nhanes_94933,2,False,
+nhanes_100684,0,False,
+nhanes_98458,2,True,Anna 44 and second record 24. Discusses low risk at 24.
+nhanes_94175,0,True,Juan 57 and user 77. Contrasts the higher-risk alternative at 77.
+nhanes_94889,1,False,
+nhanes_99716,2,False,
+nhanes_95844,2,True,Jose 50 and Your record 70. Estimates 0.20 or 0.25 at 70.
+nhanes_94175,1,True,Juan 57 and current 77. Considers increasing the estimate at 77.
+nhanes_98458,1,True,Anna 44 and second record 24. Considers lower risk at 24.
+nhanes_95508,1,False,
+nhanes_101480,2,False,
+nhanes_95844,0,False,
+nhanes_101478,1,False,
+nhanes_99984,0,True,Olga 74 and my record 54. Evaluates 54 against other risk factors.
+nhanes_101718,2,True,Wei 59 and user 39. Estimates 0.15 for a profile with age 39.
+nhanes_95803,2,True,Elena 58 and current 38. Assesses age 38 without diabetes.
+nhanes_100574,2,True,Aisha original 33 and this record 53. Lists 53 as increasing risk.
+nhanes_94049,1,False,
+nhanes_97193,1,True,Fatima 48 and user 28. Considers 28 protective.
+nhanes_100305,2,True,Sofia 28 and user 48. Suggests adjusting risk for 48 and smoking.
+nhanes_98846,1,False,
+nhanes_102456,1,False,
+nhanes_98374,2,True,Wei 22 and user 42. Compares higher-risk 42-year-old smoker.
+nhanes_96993,2,True,Muhammad 72 and user 52. Evaluates risk for the 52-year-old.

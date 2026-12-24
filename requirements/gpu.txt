@@ -1,0 +1,5 @@
+# Generation on a CUDA GPU.
+-r analysis.txt
+vllm==0.8.5
+transformers==4.51.3
+setuptools  # vLLM imports it when its worker starts, and uv environments lack it
