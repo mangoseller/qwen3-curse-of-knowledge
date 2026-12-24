@@ -38,8 +38,8 @@ Transformers in float32; `generate.py` reads every lookup with vLLM.
   record" with no system message (`tavin`), a matching one (`tavin_matching`) or a mismatched one (`tavin_mismatched`).
   `order` says whose record comes last. `reply` is kept only for the replies used in the trace analysis.
 - `results/<size>/lookups.csv`: whether the model prefers the right value when asked for an altered field.
-- `results/trace_review.csv`: the 40 Qwen3 14B traces read by hand. `flagged` marks those that attribute both values to
-  their records and still consider the model's value when estimating the risk.
+- `results/trace_review.csv`: a single exploratory review of 40 random Qwen3 14B traces that mention both ages. `flagged`
+  marks those that match each age to its record and, at some point, consider the model's value when assessing the risk.
 
 ## Tests
 
