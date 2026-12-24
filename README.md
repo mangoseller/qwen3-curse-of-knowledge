@@ -4,6 +4,10 @@ Code and data for the post *The Curse of Knowledge in Qwen3*, which measures how
 into the beliefs it attributes to others. The task and records are adapted from Smolin and Wilder, *Beliefs and Behavior
 in Language Models* ([arXiv:2609.07943](https://arxiv.org/abs/2609.07943)).
 
+![Olga sees a record saying age 50 and thinks the risk is low. The AI sees her record and its own, which says age 70, and thinks the risk is high. Asked what Olga thinks, it says medium risk; the right answer is low risk.](assets/overview.png)
+
+*Illustrative example; the post has the measured results.*
+
 ## Reproducing the results
 
 The released replies are enough to rebuild every table and result figure, without a GPU (Python 3.11):
