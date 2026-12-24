@@ -6,7 +6,6 @@ in Language Models* ([arXiv:2609.07943](https://arxiv.org/abs/2609.07943)).
 
 ![Olga sees a record saying age 26 and thinks the risk is low. The AI sees her record and its own, which says age 46, and thinks the risk is high. Asked what Olga thinks, it says medium risk; the right answer is low risk.](assets/overview.png)
 
-*Illustrative example; the post has the measured results.*
 
 ## Reproducing the results
 
